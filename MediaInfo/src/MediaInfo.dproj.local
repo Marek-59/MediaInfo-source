@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.506,C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\Delphi_ref\MediaInfo\src\uMain.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.360,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.777,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.248,C:\Users\marek\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\Delphi_ref\MediaInfo\src\MediaInfo.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.506,C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\Delphi_ref\MediaInfo\src\uMain.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.205,=D:\Delphi_ref\MediaInfo\src\MediaInfoDll.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.947,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.032,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.313,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.242,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.336,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.739,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.828,=C:\Users\marek\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
